@@ -16,7 +16,7 @@ What exists today and what is coming next.
 - Local API with pairing, SSE events and mDNS
 - Home Assistant integration (HACS): sensors, switches, buttons, actions, events, configurable card,
   offline cache, blueprints
-- English and Spanish
+- English, Spanish, French, German, Italian and Portuguese
 
 ## Coming
 
@@ -27,4 +27,4 @@ What exists today and what is coming next.
 - Import the console's own play history
 - Detection of clock changes and of play while NX Control was disabled
 - "Turn off limits until 0:00" from Home Assistant
-- More languages
+- More languages: Brazilian Portuguese, Dutch, Japanese (see [[Languages]])

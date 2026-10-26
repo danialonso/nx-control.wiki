@@ -6,6 +6,8 @@
 - [[Installation]]
 - [[Updating and uninstalling|Updating-and-Uninstalling]]
 - [[First steps|First-Steps]]
+- [[Compatibility]]
+- [[Languages]]
 
 **Using NX Control**
 - [[Profiles and modes|Profiles-and-Modes]]

@@ -3,6 +3,15 @@
 A small notice at the **top centre** of the screen, over games and the HOME menu, in the style of the
 console's own play-timer messages: a rounded pill with an alarm-clock icon.
 
+| | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/time-bar-warning.jpg" alt="5 minutes left"> | <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/time-bar-home.jpg" alt="In HOME: time left and +"> |
+| While playing: a short warning with a chime | In the HOME menu: time left; tap **+** for more time |
+| <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/time-bar-waiting.jpg" alt="Waiting for approval"> | <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/time-bar-times-up.jpg" alt="Time is up"> |
+| After asking: waiting for approval | When time is up |
+
+> The time bar is drawn in its own layer over the screen, so it does not appear in the console's own screenshots. These images show exactly how it looks.
+
 Turn it on in **Settings → Diagnostics and tests → On-screen time bar (experimental)**. The setting is
 remembered across reboots.
 

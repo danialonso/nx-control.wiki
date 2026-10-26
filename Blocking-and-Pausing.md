@@ -2,6 +2,8 @@
 
 ## Block today (one player)
 
+<img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/console-today.jpg" alt="Block for today and Turn off time limits until 0:00">
+
 Stops the player now and blocks them until 00:00.
 
 - **App:** *Today → (player) → Block for today* (confirm, PIN).

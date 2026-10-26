@@ -3,6 +3,8 @@
 Each NX Control profile is linked to a **user of the console** (same name and avatar). There is nothing
 to create: NX Control reads the console users.
 
+<img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/console-profile-mode.jpg" alt="Choosing the mode">
+
 ## Modes
 
 | Mode | Limits | Extra time | Statistics | Typical use |

@@ -33,7 +33,8 @@ and the card.
 Rules and tracking always work. Home Assistant shows the last data while the console sleeps.
 
 **Which languages?**
-English and Spanish, following the console language.
+English, Spanish, French, German, Italian and Portuguese, following the console language (and your
+profile language in Home Assistant). See [[Languages]].
 
 **Is it free?**
 Yes, free for personal use. You may share the official zip unmodified, free of charge and crediting

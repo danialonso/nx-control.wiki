@@ -6,7 +6,7 @@ NX Control installs like any popular homebrew (DBI, MissionControl, sys-clk): **
 
 | | |
 |---|---|
-| Console | Nintendo Switch running **Atmosphère** (custom firmware) |
+| Console | Nintendo Switch running **Atmosphère** (custom firmware). Tested versions: see [[Compatibility]] |
 | SD card | Any card already used with Atmosphère |
 | Optional | [Ultrahand / Tesla overlay loader](https://github.com/ppkantorski/Ultrahand-Overlay) for the [[quick panel|Quick-Panel]] |
 | Optional | Home Assistant with HACS for the [[integration|Home-Assistant-Integration]] |

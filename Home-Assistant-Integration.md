@@ -3,6 +3,8 @@
 Optional. Adds phone notifications, a dashboard card, sensors, switches and actions for automations.
 Everything stays on your local network – no cloud, no MQTT broker.
 
+<img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/ha-device.png" alt="The NX Control device in Home Assistant">
+
 ## Install
 
 The easiest way: on the console open **NX Control → Settings → Set up Home Assistant** and follow the

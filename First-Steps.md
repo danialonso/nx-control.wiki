@@ -2,6 +2,8 @@
 
 ## 1. Create the PIN
 
+<img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/console-today.jpg" alt="The Today tab">
+
 The first time you open **NX Control** it asks you to create a **PIN of 4 to 8 digits**. The PIN
 protects the settings, approving requests and turning limits off.
 

@@ -3,6 +3,11 @@
 Rules are set per profile in **NX Control → Profiles → (user)**. They only apply to *Supervised* and
 *Self-managed* profiles.
 
+| | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/console-daily-time.jpg" alt="Daily play time"> | <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/console-allowed-hours.jpg" alt="Allowed hours"> |
+| Daily play time per day | Per-game limits and allowed hours |
+
 ## Daily play time
 
 A budget for each day of the week (Monday to Sunday), from *No play* to several hours, or unlimited.

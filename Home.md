@@ -16,6 +16,10 @@ It is built for **everyone**, not only for parents:
 | 📊 **Data lovers** | Private play reports: today, yesterday, 7 days, 30 days, per game |
 | 🏠 **Smart homes** | Optional Home Assistant integration (HACS) with a ready-made dashboard card |
 
+| | | |
+|---|---|---|
+| <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/time-bar-warning.jpg" alt="Time bar"> | <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/console-today.jpg" alt="Today"> | <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/ha-card.png" alt="Home Assistant card" width="220"> |
+
 ## Principles
 
 - **Local first** – everything works without Internet.

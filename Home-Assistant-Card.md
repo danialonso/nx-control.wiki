@@ -3,6 +3,11 @@
 The integration installs the **NX Control card** automatically – no resources to add. In a dashboard:
 *Edit → Add card → NX Control*.
 
+| | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/ha-card.png" alt="Card" width="320"> | <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/ha-card-week.png" alt="Card with the last 7 days" width="320"> |
+| Full layout with a time request | "Last 7 days" open |
+
 ## What it shows
 
 - Header with the NX Control icon, the console name and **Lock console**.

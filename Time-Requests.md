@@ -2,6 +2,14 @@
 
 Players can ask for more time; a parent (or the player themselves, with the PIN) approves or denies it.
 
+<img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/time-bar-more-time.jpg" alt="Choosing extra time">
+
+*In the HOME menu, tap the orange bar and choose +15, +30 or +1 h.*
+
+<img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/ha-card.png" alt="Request in Home Assistant" width="320">
+
+*The request shows up in Home Assistant, ready to approve or deny.*
+
 ## How to ask
 
 | From | How |

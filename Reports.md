@@ -2,6 +2,11 @@
 
 NX Control records play time per player and per game from the first day.
 
+| | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/console-reports.jpg" alt="Reports on the console"> | <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/ha-card-week.png" alt="Last 7 days in Home Assistant" width="300"> |
+| On the console | In the Home Assistant card |
+
 ## In the app
 
 **Reports** tab:

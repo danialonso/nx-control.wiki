@@ -2,6 +2,11 @@
 
 ## The PIN
 
+| | |
+|---|---|
+| <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/console-pin-stick.jpg" alt="Control stick input"> | <img src="https://raw.githubusercontent.com/danialonso/nx-control/main/docs/images/screenshots/console-pin-keypad.jpg" alt="Keypad input"> |
+| Control stick input | Keypad input (hold **+** to switch) |
+
 A **4 to 8 digit** PIN protects:
 
 - changing settings and rules,

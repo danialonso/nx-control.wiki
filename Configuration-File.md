@@ -42,7 +42,7 @@ first time the service runs and is **never** included in releases.
 |---|---|---|
 | `pin_hash` | string | Hash of the PIN. Empty = no PIN (the app asks to create one) |
 | `pin_length` | number | Number of digits (for the dots on the PIN screen) |
-| `language` | string | `auto`, `en`, `es` |
+| `language` | string | `auto`: texts follow the console language (reserved for future use) |
 | `network.enabled` | bool | Local network access (API, Home Assistant) |
 | `network.port` | number | Default 8460 |
 | `defaults` | object | Default `warnings_minutes`, `grace_seconds`, `close_after_minutes` |
