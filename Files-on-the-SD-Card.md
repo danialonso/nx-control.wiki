@@ -25,7 +25,8 @@
 | `identity.json` | Console id and name used on the network |
 | `tokens.json` | Paired devices (Home Assistant…). Delete to unlink all |
 | `pairing.json` | Current pairing code (temporary) |
-| `overlay.flag` | Present = on-screen time bar on. Delete to turn it off |
+| `overlay.off` | Present = on-screen time bar off (it is on by default) |
+| `chime.off` | Present = warning sound off (it is on by default) |
 | `inbox/` | Commands from the app and quick panel (processed in a second) |
 | `events.log` | Recent activity (human readable) |
 | `log.txt` | Technical log |

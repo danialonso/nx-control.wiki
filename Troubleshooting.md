@@ -36,11 +36,12 @@ Some networks block mDNS. Add it by IP (*Add integration → NX Control*).
 They are downloaded while the console is on; wait about 5 minutes with the console on.
 
 **The time bar does not appear**
-Turn it on in Diagnostics, check *Time bar status*. It waits a few seconds after boot. If the console
-misbehaves, delete `config/nxcontrol/overlay.flag` on a PC.
+Check **Settings → Time bar** and *Time bar status* in Diagnostics. It waits a few seconds after boot.
+If the console misbehaves, create an empty file `config/nxcontrol/overlay.off` on a PC.
 
 **No chime**
-Use *Test the warning sound*; check the console volume.
+Check that **Settings → Time bar → Warning sound** is on, use *Test the warning sound* and check the
+console volume.
 
 **The bar stays on "Sending request…"**
 Update: fixed in recent versions. The request is kept on the console anyway.

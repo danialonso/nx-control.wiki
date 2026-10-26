@@ -36,12 +36,12 @@ Everything is saved immediately and the service applies it within two seconds. D
 
 ## 4. Optional extras
 
-- Turn on the [[on-screen time bar|Time-Bar]] (Settings → Diagnostics and tests).
+- The [[on-screen time bar|Time-Bar]] and its sound are on by default; you can turn them off in Settings → Time bar.
 - Connect [[Home Assistant|Home-Assistant-Integration]] for phone notifications and a dashboard card.
 
 ## What players see
 
-- At **15, 10 and 5 minutes** left: a short notice at the top of the screen with a chime (if the bar is on).
+- At **15, 10 and 5 minutes** left: a short notice at the top of the screen with a chime.
 - In the **last minute**: the notice stays on screen.
 - When time is up: a grace period to save, then the game is **sent to HOME and paused** (never closed by
   default). In HOME, an orange notice with **+** lets them ask for more time.

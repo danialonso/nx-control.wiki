@@ -12,8 +12,8 @@ console's own play-timer messages: a rounded pill with an alarm-clock icon.
 
 > The time bar is drawn in its own layer over the screen, so it does not appear in the console's own screenshots. These images show exactly how it looks.
 
-Turn it on in **Settings → Diagnostics and tests → On-screen time bar (experimental)**. The setting is
-remembered across reboots.
+The bar and its warning sound are **on by default**. Turn either of them off in **Settings → Time bar**
+(*Show the time bar on screen* and *Warning sound*). The settings are remembered across reboots.
 
 ## What it shows
 
@@ -43,10 +43,10 @@ Shortcut without touching the screen: **hold ZL + ZR for one second** to ask for
 
 ## Test the sound
 
-*Diagnostics and tests → Test the warning sound* plays the chime (the bar must be on).
+*Diagnostics and tests → Test the warning sound* plays the chime (the bar must be on, even if the sound is off).
 
 ## If something goes wrong
 
-The bar is marked experimental. If the console misbehaves, take the SD card to a PC, delete
-`config/nxcontrol/overlay.flag` and restart. *Time bar status* in Diagnostics shows `on · input ok`,
+If the console ever misbehaves, take the SD card to a PC, create an empty file
+`config/nxcontrol/overlay.off` and restart: the bar stays off until you turn it on again in Settings. *Time bar status* in Diagnostics shows `on · input ok`,
 `waiting`, `off` or an error.
