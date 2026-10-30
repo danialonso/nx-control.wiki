@@ -1,6 +1,6 @@
 # Home Assistant dashboard card
 
-The integration installs the **NX Control card** automatically – no resources to add. In a dashboard:
+The integration installs the **NX Control card** automatically – it adds and updates its own dashboard resource (and a copy in `config/www/nx_control/`), so there is nothing to add by hand. When NX Control is updated, the card offers a **Reload** button if the page still runs the previous version. In a dashboard:
 *Edit → Add card → NX Control*.
 
 | | |

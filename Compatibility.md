@@ -4,9 +4,9 @@
 
 | Console firmware | Status |
 |---|---|
+| 23.x | ✅ Tested |
 | 22.x | ✅ Tested |
 | 21.x | ✅ Tested |
-| 23.x | ⚠️ Should work, not tested yet |
 | 20.x · 19.x · 18.x | ⚠️ Should work, not tested yet |
 | Before 17.x | ❓ Not tested |
 

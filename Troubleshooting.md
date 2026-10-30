@@ -56,3 +56,11 @@ The day is based on the console clock. Keep automatic time on.
 
 Open an issue with: NX Control version, Atmosphère and firmware version, what happened, and
 `diagnostics.txt`.
+
+**The Home Assistant card looks old, or shows "Custom element doesn't exist: nx-control-card"**
+Reload the page (Ctrl+F5, or pull down in the Home Assistant app). Since 0.2.5 NX Control keeps its own
+entry in **Settings → Dashboards → ⋮ → Resources** (`/local/nx_control/nx-control-card.js`) and a copy of
+the card in `config/www/nx_control/`: do not add or edit them by hand. After the first install, restart
+Home Assistant once more so `/local` is available from the start. When a newer version is installed than
+the one the page is running, the card says so and offers a **Reload** button. In the browser console (F12)
+the card shows its version, e.g. `NX CONTROL CARD 0.2.5`.

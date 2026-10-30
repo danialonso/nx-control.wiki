@@ -33,6 +33,7 @@
 - [[Privacy]]
 
 **Project**
+- [Changelog](https://github.com/danialonso/nx-control/blob/main/CHANGELOG.md)
 - [[Architecture]]
 - [[License]]
 - [[Contributing]]

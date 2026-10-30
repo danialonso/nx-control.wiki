@@ -19,6 +19,15 @@ Manually:
    [![Add integration](https://my.home-assistant.io/badges/config_flow_start.svg)](https://my.home-assistant.io/redirect/config_flow_start/?domain=nx_control)
    and enter the console IP (shown in *Diagnostics → Local network*) and port **8460**.
 4. On the console, **Create pairing code** and type it in Home Assistant (valid 5 minutes).
+5. Home Assistant then guides you through the rest:
+   - **Phone notifications**: choose the phones that get time requests with *Approve* and *Deny*
+     (they need the Home Assistant app). A test notification is sent so you can check it arrives.
+   - **NX Control page**: what the sidebar page is, and whether to show it.
+   - **Done**: a summary with the page, the phones, and how to add the card to any dashboard
+     (*Edit dashboard → Add card → NX Control*).
+
+   Everything can be changed later in **NX Control → Configure**, which can also send a test
+   notification.
 
 The console must have *Local network access* turned on.
 
@@ -68,10 +77,22 @@ daily totals, avatar and game icons.
 | `nx_control_session_ended` | `profile_id`, `profile_name`, `console_id` |
 | `nx_control_test` | Sent by *Diagnostics → Test: send an event to Home Assistant* |
 
+## NX Control in the sidebar
+
+NX Control adds its own page to the Home Assistant sidebar, with the family icon: the card, full
+screen, for every user (so anyone can answer a time request from their phone). Phone notifications
+open this page. To hide it, turn off *Show NX Control in the sidebar* in **NX Control → Configure**;
+each user can also hide it with the usual sidebar customization.
+
 ## When the console is off or asleep
 
 Home Assistant keeps the **last known data**: the card says *Console off*, actions are disabled, and
 reports, game icons and avatars are still shown. It reconnects by itself.
+
+If the console stays off past midnight, Home Assistant starts the new day by itself, as the console
+would: played time goes back to zero, the time left follows the weekly schedule and the allowed hours,
+and "Blocked for today" and "No time limits until 0:00" end (the console lock stays). As soon as the
+console is on again, its own data takes over.
 
 ## The console got a new IP address
 

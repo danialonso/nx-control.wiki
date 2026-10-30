@@ -2,9 +2,13 @@
 
 ## Updating
 
+Each release lists its changes; all of them are in the
+[changelog](https://github.com/danialonso/nx-control/blob/main/CHANGELOG.md).
+
 1. Download the new zip from Releases.
 2. Extract it over the SD card (merge and replace files).
-3. Reboot.
+3. Reboot, or, if you copied the files without taking out the SD card (FTP, USB), open
+   **NX Control → Settings → Diagnostics and tests → Restart the NX Control service**.
 
 Profiles, rules, PIN, statistics, linked Home Assistant devices and the time bar setting are kept: they
 live in `/config/nxcontrol/`, which releases never contain.

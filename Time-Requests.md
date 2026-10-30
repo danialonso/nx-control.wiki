@@ -26,7 +26,7 @@ Only one request per player can be pending. Requests are kept on the console, ev
 |---|---|
 | **NX Control app** | *Today* shows **Time requests** at the top → choose one → Approve / Deny (PIN) |
 | **Home Assistant card** | *Approve* / *Deny* buttons |
-| **Phone notification** | With the blueprint, Approve / Deny right from the notification ([[guide|Home-Assistant-Automations]]) |
+| **Phone notification** | Approve / Deny right from the notification, on one or more phones; the others are told who answered ([[how to set it up|Home-Assistant-Automations]]) |
 | **Local API** | `POST /requests/{id}/approve` or `/deny` ([[Local API|Local-API]]) |
 
 Approving adds the time **for today** and also removes a "Block today". Home Assistant is optional:

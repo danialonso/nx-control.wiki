@@ -1,8 +1,25 @@
 # Automations and notifications
 
+## Phone notifications for time requests (built in)
+
+The easiest way, with no automation at all:
+
+1. Install the **Home Assistant app** on each phone and sign in. Each person should use their **own**
+   Home Assistant user, so the others can be told who answered.
+2. Go to **Settings → Devices & services → NX Control → Configure**.
+3. Tick the phones that should be notified (for example yours and your partner's). Leave
+   *Tell the others when someone answers* on.
+
+When a player asks for time, every phone gets "🎮 Dani asks for 15 min more" with **Approve** and
+**Deny** (shown even in Focus modes on iPhone). When someone answers, from a phone, the card or the
+console, the request disappears from every phone and the others get "✅ Inma approved 15 min for
+Dani" or "❌ … denied". The texts follow your Home Assistant language.
+
+> If you used the blueprint below before, delete that automation, or you will get two notifications.
+
 ## Blueprints
 
-Two ready-made blueprints are included in the repository.
+Two ready-made blueprints are included in the repository, for those who prefer to build their own.
 
 ### Time request notification (Approve / Deny on your phone)
 
