@@ -34,6 +34,11 @@ What exists today and what is coming next.
   and the other adapts. If an update is needed for a feature, Home Assistant says so in *Repairs*
   instead of failing.
 
+- **PIN entry your way**: choose in the app whether the PIN is typed with the **number pad** or the
+  **joystick** by default, and whether the screen shows each key you press. With the console on the
+  TV, the screen can show nothing while you type, so nobody watching learns the PIN. Each of these is
+  a setting.
+
 ## Coming
 
 - Local **web panel** to edit rules from any browser (and `PUT /profiles/{id}` in the API)
