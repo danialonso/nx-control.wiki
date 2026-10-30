@@ -13,7 +13,7 @@
 | Atmosphère | Status |
 |---|---|
 | 1.11.x | ✅ Tested |
-| 1.12.x | ⚠️ Should work, not tested yet |
+| 1.12.x | ✅ Tested |
 
 ✅ Tested: used daily on these versions · ⚠️ Should work: nothing NX Control uses changed, but not
 confirmed yet · ❓ Not tested: may work, no guarantee.
